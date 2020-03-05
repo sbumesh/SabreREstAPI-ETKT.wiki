@@ -1,0 +1,1 @@
+http://files.developer.sabre.com/drc/providerdoc/Ticketing/SampleGetElectronicDocumentTicketRS.xml
